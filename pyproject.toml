@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dio-image-processing"
+version = "0.1.0"
+description = "Pacote simples de processamento de imagens para estudo (DIO)."
+readme = "README.md"
+authors = [ { name = "Seu Nome", email = "seu.email@example.com" } ]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "opencv-python>=4.9.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Intended Audience :: Education",
+]
+keywords = ["image", "processing", "dio", "example"]
+
+[project.urls]
+Homepage = "https://github.com/stampini81/Criando-um-Pacote-de-Processamento-de-Imagens-com-Python"
+Repository = "https://github.com/stampini81/Criando-um-Pacote-de-Processamento-de-Imagens-com-Python"
+Issues = "https://github.com/stampini81/Criando-um-Pacote-de-Processamento-de-Imagens-com-Python/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["image_processing*"]
